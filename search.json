@@ -1,0 +1,163 @@
+[
+  {
+    "objectID": "projects/retention-intelligence.html",
+    "href": "projects/retention-intelligence.html",
+    "title": "University Retention Intelligence",
+    "section": "",
+    "text": "COMPLETED APPLICATION · VERSION 1.0\nAn interactive platform to help university leaders understand first-year retention, identify unusual changes and evaluate where further investigation may be useful.\nExplore Interactive Dashboard\nPublic application verified December 1, 2026. No sign-in or API key is required for the released workflows."
+  },
+  {
+    "objectID": "projects/retention-intelligence.html#at-a-glance",
+    "href": "projects/retention-intelligence.html#at-a-glance",
+    "title": "University Retention Intelligence",
+    "section": "At a glance",
+    "text": "At a glance\n\n\n1,515 Institutions\n\n\n15,150 Institution-years\n\n\n2015–2024 Survey years"
+  },
+  {
+    "objectID": "projects/retention-intelligence.html#business-problem-and-objective",
+    "href": "projects/retention-intelligence.html#business-problem-and-objective",
+    "title": "University Retention Intelligence",
+    "section": "Business problem and objective",
+    "text": "Business problem and objective\nRetention rates alone do not tell leaders whether a change is unusual, how an institution compares with its peers, or how many students might be affected. This independent project translates public data into a transparent, interactive framework for monitoring, investigation, planning and communication."
+  },
+  {
+    "objectID": "projects/retention-intelligence.html#data-and-methodology",
+    "href": "projects/retention-intelligence.html#data-and-methodology",
+    "title": "University Retention Intelligence",
+    "section": "Data and methodology",
+    "text": "Data and methodology\nThe project uses public aggregate IPEDS data from the National Center for Education Statistics. The balanced panel includes eligible four-year, bachelor’s-offering institutions across the 50 states and Washington, D.C., with directly reported retention and adjusted cohorts of at least 20 in every study year. The primary metric is first-year retention of first-time, full-time bachelor’s-seeking undergraduates, calculated from retained counts and adjusted cohorts. Qualifying early bachelor’s completers are included according to applicable reporting rules. Survey year is the observation year, not the entry year. The selected panel is not a census of all U.S. institutions.\nThe analytical workflow combines Python and SQL reconciliation, longitudinal comparisons, rule-based historical monitoring, peer benchmarking, chronological forecast evaluation and transparent what-if modeling."
+  },
+  {
+    "objectID": "projects/retention-intelligence.html#selected-findings",
+    "href": "projects/retention-intelligence.html#selected-findings",
+    "title": "University Retention Intelligence",
+    "section": "Selected findings",
+    "text": "Selected findings\n\n\n\nMeasure\nResult\n\n\n\n\n2024 cohort-weighted retention\n82.19%\n\n\n2024 institution-average retention\n75.65%\n\n\n2024 adjusted cohort\n1,560,956\n\n\n2024 retained count\n1,283,007\n\n\nInstitutions with declining retention in 2021\n937 (61.85%)\n\n\n2024 warning or critical monitoring flags\n101\n\n\n\nWeighted and institution-average rates answer different questions. Historical changes are descriptive; monitoring flags indicate where to investigate, not proof of failure or a prediction of individual attrition.\nThe selected three-year moving-average forecast achieved retrospective MAE of 3.491 percentage points and RMSE of 5.386 percentage points over 4,545 institution-year evaluations in 2022–2024. The nominal 90% empirical intervals covered 91.79% of those observations. This period informed model development and was not an untouched final test. The 2025 projections are historical provisional forecasts based on data through 2024, not actual results or current forecasts."
+  },
+  {
+    "objectID": "projects/retention-intelligence.html#interactive-application",
+    "href": "projects/retention-intelligence.html#interactive-application",
+    "title": "University Retention Intelligence",
+    "section": "Interactive application",
+    "text": "Interactive application\nThe application includes eleven pages spanning project orientation, executive overview, historical retention, early-warning monitoring, peer benchmarking, strategic insights, forecasting and uncertainty, descriptive disruption and recovery, retention and revenue scenarios, executive intelligence and an analytical assistant.\nIt helps users compare historical trends, investigate monitoring signals, review peer context and explore hypothetical student and revenue impacts under explicit assumptions."
+  },
+  {
+    "objectID": "projects/retention-intelligence.html#share-your-feedback",
+    "href": "projects/retention-intelligence.html#share-your-feedback",
+    "title": "University Retention Intelligence",
+    "section": "Share your feedback",
+    "text": "Share your feedback\nHelp improve University Retention Intelligence by sharing your dashboard experience and suggestions for future analytical and responsible AI enhancements.\nShare Your Feedback\nApproximately 2–3 minutes. Participation is voluntary. No email address is required. Please do not include personal, confidential or student-level information."
+  },
+  {
+    "objectID": "projects/retention-intelligence.html#dashboard-walkthrough",
+    "href": "projects/retention-intelligence.html#dashboard-walkthrough",
+    "title": "University Retention Intelligence",
+    "section": "Dashboard walkthrough",
+    "text": "Dashboard walkthrough\nSelected screenshots from the released interactive application. All figures are historical or illustrative as labeled. Select an image to view it at full size.\n\nExecutive Overview\n\n\n\nExecutive Overview dashboard showing 2024 retention KPIs, ten-year trends, sector comparisons and monitoring counts.\n\n\nCompare weighted and institution-average retention, trends by survey year and sector-level performance in the selected balanced panel.\n\n\nEarly-Warning Monitoring\n\n\n\nEarly-Warning Monitoring dashboard showing alert counts, historical deviations, review indicators and the investigation queue.\n\n\nReview descriptive monitoring classifications, historical Z-scores and investigation priorities. Flags are prompts for investigation, not predictions of dropout.\n\n\nPeer Benchmarking\n\n\n\nPeer Benchmarking dashboard showing nine groups, leave-one-out peer comparisons and group coverage.\n\n\nCompare institutions against structurally defined peer groups while excluding each institution from its own reference mean.\n\n\nForecasting & Uncertainty\n\n\n\nForecasting dashboard showing observed retention and historical provisional 2025 projection with empirical uncertainty.\n\n\nExplore a historical provisional 2025 estimate based on observations through 2024. The empirical interval is not a guaranteed prediction interval or a current forecast.\n\n\nRetention & Revenue Scenario Simulator\n\n\n\nScenario simulator showing adjustable cohort, retention and tuition assumptions and hypothetical results.\n\n\nTranslate a hypothetical retention change into expected additional retained students and illustrative tuition impact; neither represents an observed outcome or guaranteed revenue.\n\n\nExecutive Intelligence\n\n\n\nExecutive Intelligence page showing a deterministic briefing, observed retention, peer context and a historical provisional forecast.\n\n\nReview verified evidence and rule-based executive priorities. This screenshot illustrates deterministic briefing, not a live AI response."
+  },
+  {
+    "objectID": "projects/retention-intelligence.html#responsible-ai",
+    "href": "projects/retention-intelligence.html#responsible-ai",
+    "title": "University Retention Intelligence",
+    "section": "Responsible AI",
+    "text": "Responsible AI\nVerified analytical outputs remain the source of truth. The application provides deterministic executive briefings and guided analytical answers, with eight recorded executive AI comparisons and fifteen recorded question-interpretation examples. Recorded examples illustrate bounded AI behavior; they are not live generative responses. The released application does not make live model requests."
+  },
+  {
+    "objectID": "projects/retention-intelligence.html#validation-and-limitations",
+    "href": "projects/retention-intelligence.html#validation-and-limitations",
+    "title": "University Retention Intelligence",
+    "section": "Validation and limitations",
+    "text": "Validation and limitations\nThe release passed 130 local QA checks; the owner also reported successful loading of all eleven cloud pages and all nine cloud interaction checks. Anonymous browser access was verified. These are application release checks rather than independent validation of real-world decision effectiveness.\nThe analysis cannot identify individual students at risk, establish causation or guarantee future outcomes. Balanced-panel selection, reporting changes, provisional source data, small cohorts and peer definitions affect interpretation. Revenue scenarios are hypothetical, not measured tuition losses or guaranteed gains. Historical recovery comparisons are descriptive, not causal estimates."
+  },
+  {
+    "objectID": "projects/retention-intelligence.html#skills-demonstrated",
+    "href": "projects/retention-intelligence.html#skills-demonstrated",
+    "title": "University Retention Intelligence",
+    "section": "Skills demonstrated",
+    "text": "Skills demonstrated\nBusiness analytics · Data analytics · Business intelligence · Python · SQL · Statistical monitoring · Forecast evaluation · Scenario analysis · Evidence-grounded AI · Streamlit · Git-based deployment\nExplore Interactive Dashboard\nSource code is maintained privately and may be requested, subject to approval. Contact for professional inquiries and feedback."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "A curated collection of completed analytical work, with case studies and interactive applications.\n\nHIGHER EDUCATION ANALYTICS\n\nUniversity Retention Intelligence\nAn interactive decision-intelligence platform combining statistical monitoring, institutional benchmarking, forecasting, financial simulations and evidence-grounded AI demonstrations.\n\n\n1,515\nInstitutions\n\n\n15,150\nObservations\n\n\n11\nInteractive pages\n\n\nView Case Study Explore Live Dashboard ↗\nSource code available upon request."
+  },
+  {
+    "objectID": "index.html#professional-expertise",
+    "href": "index.html#professional-expertise",
+    "title": "Vindhya Hegde",
+    "section": "Professional Expertise",
+    "text": "Professional Expertise\n\n\nBusiness Strategy\n\n\nMarketing Analytics\n\n\nBusiness Analytics\n\n\nBusiness Intelligence\n\n\nData Analytics\n\n\nDecision Science\n\n\nPredictive Modeling\n\n\nApplied AI & ML\n\n\nData Engineering"
+  },
+  {
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "Vindhya Hegde",
+    "section": "Featured Projects",
+    "text": "Featured Projects\n\nHIGHER EDUCATION ANALYTICS\n\nUniversity Retention Intelligence\nAn interactive decision-intelligence platform combining statistical monitoring, institutional benchmarking, forecasting, financial simulations and evidence-grounded AI demonstrations.\n\n\n1,515\nInstitutions\n\n\n15,150\nObservations\n\n\n11\nInteractive pages\n\n\nView Case Study Explore Live Dashboard ↗\nSource code available upon request."
+  },
+  {
+    "objectID": "index.html#lets-connect",
+    "href": "index.html#lets-connect",
+    "title": "Vindhya Hegde",
+    "section": "Let’s Connect",
+    "text": "Let’s Connect\nOpen to professional networking, analytics opportunities and collaboration.\n\nin Vindhya Hegde\nStrategy | Analytics | Decision Intelligence | Applied AI\nConnect on LinkedIn"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "I am a data analytics and business intelligence professional with a multidisciplinary background in business strategy, marketing, statistical modeling and applied AI. I connect business questions with analytical methods and communicate the resulting evidence in a way that supports decisions."
+  },
+  {
+    "objectID": "about.html#professional-background",
+    "href": "about.html#professional-background",
+    "title": "About Me",
+    "section": "Professional background",
+    "text": "Professional background\nMy experience spans institutional analytics, business intelligence, reporting, data preparation and predictive modeling. I approach projects with a focus on understanding the business objective, establishing trustworthy metrics and presenting results with appropriate context."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\n\nMaster of Science in Analytics\nMaster of Business Administration, Marketing"
+  },
+  {
+    "objectID": "about.html#how-i-work",
+    "href": "about.html#how-i-work",
+    "title": "About Me",
+    "section": "How I work",
+    "text": "How I work\n\n\nUnderstand\nDefine the decision, business context and success criteria.\n\n\nAnalyze\nPrepare reliable data and choose appropriate statistical and analytical methods.\n\n\nValidate\nCheck calculations, assumptions, model performance and limitations.\n\n\nCommunicate\nMake results accessible through dashboards, clear explanations and decision support."
+  },
+  {
+    "objectID": "about.html#technical-toolkit",
+    "href": "about.html#technical-toolkit",
+    "title": "About Me",
+    "section": "Technical toolkit",
+    "text": "Technical toolkit\nPython · SQL · SAS · Power BI · Tableau · Statistical modeling · Machine learning · Streamlit · Applied AI\nExplore completed projects"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "I welcome professional networking, analytics opportunities, project feedback and collaboration inquiries."
+  },
+  {
+    "objectID": "contact.html#professional-inquiries",
+    "href": "contact.html#professional-inquiries",
+    "title": "Contact",
+    "section": "Professional inquiries",
+    "text": "Professional inquiries\nFor questions about a project, please include the project name and a brief description of your inquiry. Source-code access may be requested and is subject to approval.\n\nin Vindhya Hegde\nStrategy | Analytics | Decision Intelligence | Applied AI\nConnect on LinkedIn\n\nExplore completed projects"
+  },
+  {
+    "objectID": "contact.html#share-your-feedback",
+    "href": "contact.html#share-your-feedback",
+    "title": "Contact",
+    "section": "Share your feedback",
+    "text": "Share your feedback\nHelp improve University Retention Intelligence by sharing your dashboard experience and suggestions for future analytical and responsible AI enhancements.\nShare Your Feedback\nApproximately 2–3 minutes. Participation is voluntary. No email address is required. Please do not include personal, confidential or student-level information."
+  }
+]

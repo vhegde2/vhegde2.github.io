@@ -1,0 +1,76 @@
+/* Personal portfolio: navy, teal, and white. Local assets only. */
+:root {
+  --navy: #1b263d; --teal: #287a75; --teal-hover: #1b5c58;
+  --background: #f4f6fa; --text: #1b263d; --muted: #586579;
+  --border: #dce2ea; --white: #fff;
+}
+body { background: var(--background); color: var(--text); font-family: "Segoe UI", Arial, sans-serif; line-height: 1.55; }
+.navbar { background: var(--navy) !important; box-shadow: none; }
+.navbar .navbar-container { max-width: 1180px; margin-inline: auto; padding-inline: 1.25rem; }
+.navbar-brand { color: white !important; font-size: 1rem; font-weight: 750; text-transform: uppercase; letter-spacing: .025em; }
+.navbar .nav-link { color: #f0f4f9 !important; font-size: .92rem; }
+.navbar .nav-link:hover, .navbar .nav-link.active { color: #9de1db !important; }
+main.content { max-width: 1120px; width: 100%; margin-inline: auto; padding: 1rem 1.1rem 1.8rem; min-width: 0; }
+main.content:has(.portfolio-home) #title-block-header { display: none; }
+h1, h2, h3 { color: var(--navy); font-weight: 700; }
+h1 { font-size: clamp(1.8rem,3.6vw,2.5rem); }
+h2 { margin: 1.8rem 0 1rem; padding-bottom: .5rem; border-bottom: 1px solid var(--border); font-size: 1.35rem; }
+h3 { font-size: 1.15rem; }
+p { margin: 0 0 .85rem; }
+a { color: var(--teal); }
+a:hover { color: var(--teal-hover); }
+a:focus-visible, button:focus-visible { outline: 3px solid #bd7c26; outline-offset: 3px; }
+.portfolio-hero { background: var(--navy); color: #f0f4fa; padding: clamp(1.3rem,3.2vw,2.6rem); border-radius: 12px; margin-bottom: 1.3rem; }
+.eyebrow { color: var(--teal); font-size: .78rem; font-weight: 750; letter-spacing: .045em; }
+.portfolio-hero .eyebrow { color: #a1dfd8; }
+.portfolio-hero h1 { color: #fff; font-size: clamp(1.9rem,3.5vw,2.8rem); margin: .5rem 0 .7rem; line-height: 1.2; }
+.hero-subtitle { display: block; color: #fff; font-size: clamp(1.2rem,2.4vw,1.7rem); font-weight: 700; line-height: 1.3; }
+.portfolio-hero p:last-child { margin-bottom: 0; }
+.portfolio-home h2 { font-size: 1.05rem; text-transform: uppercase; font-weight: 650; letter-spacing: .035em; margin: 1.6rem 0 .85rem; padding: 1.1rem 0 0; border: 0; border-top: 1px solid var(--border); }
+.portfolio-home .portfolio-hero + h2 { border-top: 0; padding-top: 0; }
+.expertise-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .7rem; margin: .8rem 0 1.2rem; }
+.expertise-card { background: #fff; padding: 1rem; border: 1px solid #edf0f4; border-radius: 9px; min-width: 0; }
+.expertise-card h3 { margin: 0 0 .4rem; }
+.expertise-card p { margin: 0; }
+.compact-grid .expertise-card { padding: .85rem 1rem; font-size: .96rem; font-weight: 550; line-height: 1.35; }
+.compact-grid .expertise-card::before { content: "\2713"; display: block; width: 1.1rem; height: 1.1rem; line-height: 1rem; text-align: center; border: 1px solid var(--teal); border-radius: 50%; color: var(--teal); margin-bottom: .42rem; font-size: .76rem; }
+.project-card { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: clamp(1.1rem,2.3vw,1.8rem); margin: .7rem 0 1.4rem; }
+.project-card h2,.project-card h3 { color: var(--navy); margin: .4rem 0 .75rem; border: 0; padding: 0; font-weight: 700; text-transform: none; font-size: clamp(1.25rem,2.2vw,1.55rem); }
+.metric-strip { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .8rem; margin: .95rem 0 1.15rem; }
+.metric-item { min-width: 0; }
+.metric-item p { margin: 0; font-size: .82rem; color: var(--muted); }
+.metric-value { display: block; font-size: clamp(1.15rem,2.4vw,1.8rem); font-weight: 750; color: var(--teal); margin-bottom: .35rem; line-height: 1.3; }
+.btn { border-radius: 7px; padding: .57rem .9rem; font-size: .9rem; font-weight: 650; margin: .15rem .25rem .15rem 0; white-space: normal; text-decoration: none; }
+.btn-primary { background: var(--teal); border-color: var(--teal); color: #fff; }
+.btn-primary:hover,.btn-primary:focus { background: var(--teal-hover); border-color: var(--teal-hover); color: #fff; }
+.btn-navy { background: var(--navy); border-color: var(--navy); color: #fff; }
+.btn-navy:hover,.btn-navy:focus { background: #303e57; color: #fff; }
+.btn-outline-primary { color: var(--teal); border-color: var(--teal); }
+.btn-outline-primary:hover { color: #fff; background: var(--teal); border-color: var(--teal); }
+.hero-cta { display: block; width: 100%; margin: .8rem 0 0; text-align: center; }
+.source-note { color: var(--muted); font-size: .82rem; }
+.project-card p:last-child { margin-bottom: 0; }
+.contact-link { font-weight: 600; }
+.nav-footer { background: var(--navy); color: #fff; padding: 1rem; }
+.nav-footer .nav-footer-center { color: #fff; font-size: .84rem; }
+.nav-footer .nav-footer-center strong { font-size: 1rem; }
+.section-intro { font-size: 1.1rem; }
+#TOC a.active { color: var(--teal) !important; }
+@media (max-width: 720px) {
+  main.content { padding: .7rem .75rem 1.1rem; }
+  .expertise-grid:not(.compact-grid) { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .compact-grid { gap: .4rem; }
+  .compact-grid .expertise-card { padding: .65rem .55rem; font-size: .86rem; overflow-wrap: anywhere; }
+  .metric-strip { gap: .45rem; }
+  .metric-item p { font-size: .78rem; }
+}
+@media (max-width: 365px) { .compact-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+
+/* Approved professional LinkedIn contact card */
+.linkedin-card { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 1.15rem; margin: .75rem 0 1.25rem; }
+.linkedin-mark { display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; border-radius: 4px; background: #0a66c2; color: #fff; font-size: 1.35rem; font-weight: 750; margin-right: .55rem; vertical-align: middle; }
+.linkedin-name { color: var(--navy); font-weight: 700; vertical-align: middle; }
+.linkedin-tagline { color: var(--muted); font-size: .88rem; }
+a.linkedin-button { background: #0a66c2; border: 1px solid #0a66c2; color: #fff; display: block; text-align: center; width: 100%; margin: .25rem 0 0; }
+a.linkedin-button:hover, a.linkedin-button:focus { background: #004182; border-color: #004182; color: #fff; }
+.linkedin-card p:last-child { margin-bottom: 0; }
